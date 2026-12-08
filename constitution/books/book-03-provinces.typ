@@ -3,7 +3,7 @@
 = Book III — The Provinces
 
 #book-intro[
-  Book III establishes the geography of the Republic. Every Province is an app or repository. Every Province has internal structure — a Capital, Regions, Borders, and Roads. Every Province must be charted before Builders may work it substantially. Oversight activates on accumulated mass, and — by Article 2's consequence test — on the character of what a Province can damage. Clusters group Provinces under shared Censors — four of them, all now seated, with one Province holding a censorial exception against its own Cluster. Territory enters by Foundation, or by Admission (Article 6), which absorbs a Province that already exists. Monument Projects are a special designation for developmental work of era-defining importance.
+  Book III establishes the geography of the Republic. Every Province is an app or repository. Every Province has internal structure — a Capital, Regions, Borders, and Roads. Every Province must be charted before Builders may work it substantially. Oversight activates on accumulated mass, and — by Article 2's consequence test — on the character of what a Province can damage. Clusters group Provinces under shared Censors — five of them, four held by seated Censors (one interim) and one held by the Consul on an interim under written sunset, with one Province holding a censorial exception against its own Cluster. Territory enters by Foundation, or by Admission (Article 6), which absorbs a Province that already exists. Monument Projects are a special designation for developmental work of era-defining importance.
 ]
 
 #article("1", "Provincial Geography")
@@ -265,9 +265,10 @@ Provinces are organized into Clusters under shared Censors. A Cluster is the cen
     text(font: "DejaVu Sans", weight: "bold", size: 9pt, fill: accent)[Censor],
   ),
   [*A*], [Codex + SproutLab + MSc], [Cipher (The Codewright)],
-  [*B*], [SEP Invoicing + SEP Dashboard + SEP-Ops (`soma-internal`)], [Nyx (The Contrarian, proposed)],
+  [*B*], [SEP Invoicing + SEP Dashboard + SEP-Ops (`soma-internal`)], [Nyx (The Contrarian)],
   [*C*], [Command Center + Temple of Mars (Monument class)], [Cipher — INTERIM, pending successor],
   [*D*], [MyFin (Finance)], [Nyx (The Contrarian)],
+  [*E*], [Fabrica (Ludus — games)], [The Consul — INTERIM, sunset per canon-inst-010],
 )
 
 #v(3mm)
@@ -280,7 +281,11 @@ Provinces are organized into Clusters under shared Censors. A Cluster is the cen
     never new law — it propagates `canon-inst-003` of 24 May 2026, which established Cluster C
     and which this table had gone three months without recording; its ratification here is the
     Constitution catching up to a decree already minted. The Cluster D row is new. Its Censor
-    seat stands vacant and is not filled by this decree.
+    seat stands vacant and is not filled by this decree. The Cluster E row was added 8 December
+    2026 by decree 0035, which also corrected the Cluster B row's stale *proposed* (Nyx seated
+    1 September 2026, decree 0023). The Consul's integration step on that amendment was recused
+    for interest; it went to the Sovereign's delegate with the Cabinet's analysis and without a
+    Consul Recommendation.
   ]
 )
 
@@ -289,6 +294,8 @@ Cluster membership reflects domain adjacency, shared architectural character, or
 Cluster C was established on 24 May 2026 by canon-inst-003 as the *Monument class* — the constitutional grouping that contains every Monument-designated Province. Command Center (the founding Monument per Edict VI) and Temple of Mars (its Watchtower sibling) are its members, and future Monument designations enrol into it. The ‘Monument’ label persists as a Province-class attribute; Cluster C is the censorial unit that holds them. Cipher was named its Censor on an explicitly *interim* basis pending a successor — a seat the canon directed should not “silently calcify into permanent,” and which has stood open since.
 
 Cluster D holds MyFin, the Finance Province, on domain-adjacency grounds: its subject matter (the Architect's personal capital, governed by Book IX Article 10) shares no data boundary, architectural character, or censorial surface with any existing Cluster, and Article 10's firewall makes such sharing constitutionally undesirable rather than merely absent. Its Censor is *Nyx*, seated 1 September 2026. The choice is temperamental before it is administrative: MyFin is a Province built on falsifiability — every position carries the condition that would disprove it — and Nyx is the companion whose whole craft is stress-testing a claim until it breaks. A Province that must be argued with was given the companion who argues. The appointment also satisfies the independence condition canon-inst-007 imposed on itself: Nyx descends from neither Ashara nor Vex, so MyFin's Builder and its risk Governor answer to a reviewing jurisdiction outside their shared lineage.
+
+Cluster E, *Ludus* — Latin for both game and school — was established on 8 December 2026 by canon-inst-010 and holds Fabrica, the Province of assistive tools for supply-chain and automation games. Its ground is domain adjacency, as Cluster D's is: games share no data boundary, architectural character or censorial surface with any existing Cluster, and the Sovereign ruled that the new territory should not inherit another Cluster's way of resolving things. Its geography has three tiers: the Cluster is the domain, a Province is a genre, a Region is a title; a new genre is a new Province of Ludus, never a Region of Fabrica. Its Censor is *the Consul*, on an interim. During the interim the Consul is the cluster Censor of Ludus for the purposes of Edict V and Book V, and where Book V requires the signatures of both the Censor and the Consul the Sovereign supplies the second, in person. The interim ends at the first of a second title in Fabrica, a second Province in Ludus, or ninety days from the ratifying decree; at the trigger the Consul presents an appointment or a written finding of shortage, the Sovereign ratifies or renews once for no more than ninety days, and a lapse is entered as a finding against the canon. The sunset is the lesson of Cluster C, written so that this interim cannot calcify the way that one has.
 
 Monument Projects operate outside normal Clusters. Their supervisory pattern differs — direct Consul and Sovereign oversight — and they often warrant per-Builder Censors rather than per-Cluster Censors.
 

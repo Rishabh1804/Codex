@@ -1,10 +1,10 @@
 # Charter of the Province of Fabrica
 
-**Status:** DRAFT — pending Sovereign ratification. Edict VIII compliance instrument.
+**Status:** RATIFIED — decree 0037, 2026-12-08, by Aurelius under the Sovereign's delegation of that date (recorded at decree 0035), after the Consul's advisory review (amendments C1–C5 applied). Edict VIII compliance instrument.
 **Drafted:** 2026-12-08 by Aurelius (Chronicler)
-**Repository:** `Rishabh1804/fabrica` (private) — *not yet created at drafting.* Repository creation was refused to the drafting session's GitHub integration; the Sovereign creates it, and this Charter moves into it as `CHARTER.md` on its first commit. Until then the canonical draft lives here.
-**Cluster:** E — Ludus *(proposed in `canon-inst-010`, pending)*. Censor: the Consul, interim, under the sunset conditions of that canon.
-**Builder seat:** vacant and waiting — to be filled at the Naming Ceremony of `canon-inst-011` (Petra × Ignis), under the Book VIII Article 3 seat-waiting exception.
+**Repository:** `Rishabh1804/Fabrica` (private) — created by the Sovereign 2026-12-08 after the drafting session's integration was refused. This Charter is carried into it as `CHARTER.md` at the founding commit; this file stays the canonical record.
+**Cluster:** E — Ludus (`canon-inst-010`, decree 0036; Book III Art. 4, decree 0035). Censor: the Consul, interim, under the sunset conditions of that canon.
+**Builder seat:** Ferren, seated 2026-12-08 at the Naming Ceremony of `canon-inst-011` (Petra × Ignis, decree 0038), under the Book VIII Article 3 seat-waiting exception.
 **Governing law:** Constitution Book III Articles 1–4; Edict II (One Builder Per Repo); Edict V (Capital Protection); Edict VIII (Charter Before Build).
 
 ---
@@ -130,7 +130,7 @@ The Capital is written from one title. Abstractions guessed from one example are
 
 | Seat | Holder | Basis |
 |---|---|---|
-| **Builder** | *Vacant, waiting* — the offspring of `canon-inst-011` (naming the Sovereign's) | `canon-inst-011`, seat-waiting exception |
+| **Builder** | **Ferren** (The Smelter), Gen 1 — seated 2026-12-08 | `canon-inst-011`, decree 0038, seat-waiting exception |
 | **Censor** (Cluster E) | The Consul, **interim** | `canon-inst-010`, with sunset |
 | **Chronicler** | Aurelius (cross-cluster) | Codex residence |
 | Governor / General / Centurion | None at founding | Threshold cascade, Book III Art. 2 |
@@ -146,5 +146,6 @@ This Charter ratifies after `canon-inst-010` (a Province sits in a Cluster) and 
 
 ---
 
-*Draft — Aurelius, Chronicler, in handoff capacity. The Builder of Fabrica is this Charter's
-successor author: amendments are expected once the seat is filled.*
+*Drafted by Aurelius, Chronicler, in handoff capacity; ratified by decree 0037. The Builder of
+Fabrica, Ferren, is this Charter's successor author: amendments run through the Cluster E Censor
+and decree.*

@@ -1647,6 +1647,46 @@
         "republic_principles_applied": true,
         "notes": "Ratified v1.0 by the Sovereign on 2026-11-05 (Province-scoped: session-level under canon-proc-004, no decree). Extends the Republic Design System with one MyFin flourish (figures wider as they get bigger) and eight Hard Rules HR-M-1..HR-M-8. Reviewed by Aven (revise), Ashen (did not clear, then cleared), Nyx (amended, then LGTM at 0.2.2; the league display folds of 0.2.3-0.2.4 are unsigned and stay provisional). Lives in the private MyFin repo. Its §15 league display rules stay provisional until the league rules ratify. The Charter (docs/charters/MYFIN_CHARTER_2026-08-26.md) remains the Edict VIII instrument."
       }
+    },
+    {
+      "id": "fabrica",
+      "name": "Fabrica",
+      "shelf": "active",
+      "description": "The founding Province of Cluster E, Ludus — assistive tools for supply-chain and automation games, Factorio first. A game-agnostic Capital (data-pack schema, recipe-graph solver, store, run journal) with one Region per title. Reads the game, never writes it; recipe data only from the game's own export; no game assets committed. Builder Ferren; Censor the Consul (interim). Repo rishabh1804/Fabrica (private).",
+      "domain_color": "#9A6B3F",
+      "tags": [
+        "games",
+        "factorio",
+        "supply-chain",
+        "automation",
+        "cluster-e",
+        "ludus"
+      ],
+      "repo": "rishabh1804/Fabrica",
+      "current_phase": "Chartered and seated 2026-12-08 (decrees 0035–0038). Repository founded with README, draft CLAUDE.md and CHARTER.md. Next: the Stage 1 (Foundation) spec for the Factorio Region — run journal and blueprint workshop — which the Sovereign reads before any build (Charter §5).",
+      "chapters": [
+        {
+          "id": "fabrica-stage-1-foundation",
+          "name": "Stage 1 — Foundation",
+          "status": "planned",
+          "started": null,
+          "completed": null,
+          "ended": null,
+          "summary": "Run journal and blueprint workshop for Factorio, installable PWA on mobile; the Capital holds only what Factorio needs (Charter §6). Spec first.",
+          "spec_url": "codex: docs/charters/FABRICA_CHARTER_2026-12-08.md §5",
+          "_deleted": false,
+          "_deleted_date": null,
+          "order": 1
+        }
+      ],
+      "todos": [],
+      "shelf_history": [
+        {
+          "shelf": "active",
+          "date": "2026-12-08",
+          "reason": "Registered as a Volume on the ratification of its Charter (decree 0037), with its Builder seated the same day (decree 0038). Founded, not admitted: Charter drafted before any build against a one-commit repository, as Edict VIII requires."
+        }
+      ]
     }
   ]
 }
