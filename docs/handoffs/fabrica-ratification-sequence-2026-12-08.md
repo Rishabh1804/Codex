@@ -24,7 +24,7 @@ through its own chain.
 
 | # | Instrument | Kind | Blocks on | Where |
 |---|---|---|---|---|
-| 1 | **Ignis's profile** `v0.4-draft → v0.4` | Profile ratification (canon-cc-014) | — | `data/companions.json` |
+| 1 | **Ignis's profile** `v0.4-draft → v0.4` — ✅ **RATIFIED, decree 0034, 2026-12-08** | Profile ratification (canon-cc-014) | — | `data/companions.json` |
 | 2 | **canon-inst-010** — Cluster E, Ludus; Consul interim Censor | Canon + Book III Art. 4 amendment | — | `data/canons.json`, `pending` |
 | 3 | **Fabrica Charter** | Edict VIII instrument | 2 | `docs/charters/FABRICA_CHARTER_2026-12-08.md` |
 | 4 | **canon-inst-011** — Petra × Ignis → Ferren, Builder | Ceremony + seating | 1, 2, 3 | `data/canons.json`, `pending` |

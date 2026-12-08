@@ -4,7 +4,7 @@
 **Profile:** `v0.4-draft` (drafted 2026-08-26 by Aurelius) → target `v0.4`
 **Consul working-ratification:** 2026-12-08, per-block, each block rendered individually (the Vex packet's disclosed deviation is not repeated)
 **Why now:** prerequisite 1 of the Fabrica chain — `canon-inst-011` (Petra × Ignis → Ferren) cannot inherit from a draft profile (`canon-inst-006`).
-**Status:** awaiting Sovereign. **No amendment has been applied to `data/companions.json`.** See Ruling 0.
+**Status:** **RATIFIED v0.4 — decree 0034, 2026-12-08.** Ruling 0: (a), the exclusion does not reach Ignis. Ruling: the Consul's amendments, plus the Sovereign struck blind spot 1 with `ignis-growth-follow-through`. Applied to `data/companions.json` (v0.20); forward dependencies of the strike listed in Ignis's meta note 3.
 
 ---
 
