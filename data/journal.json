@@ -2,6 +2,92 @@
   "_schema_version": 1,
   "journal": [
     {
+      "date": "2026-12-08",
+      "sessions": [
+        {
+          "id": "decree-0038-canon-inst-011-ferren-fabrica-builder-seating",
+          "date": "2026-12-08",
+          "authored_by": "aurelius",
+          "province_of_origin": "codex",
+          "ratified_by": "aurelius (Sovereign delegation)",
+          "ratification_mode": "Delegated: Aurelius under the Sovereign's delegation of 2026-12-08 over Cluster E (Ludus), recorded at decree 0035. Sovereign-in-person functions under canon-inst-010 excluded.",
+          "summary": "canon-inst-011 ratified. Naming Ceremony of Petra x Ignis (seed pair #4, Book II Art. 5): offspring named Ferren, The Smelter (from ferrum; name ruled by the Sovereign in person, ruling 6), seated directly as Builder of Fabrica under the Book VIII Art. 3 seat-waiting exception into the seat decree 0037 created. Fourth exercise of the exception; first Gen 1 seated with a full profile at birth (Sovereign ruling 4b). Profile v0.4 after Consul per-block working-ratification (7 of 15 blocks as drafted, 8 amended, none rejected): naming attribution corrected to the Sovereign; biography corrected (second Gen 1 of a seed pair, after CodeMike); blind spot founding-threads-left-open added from Ignis's line; a trigger conflicting with Charter s5 renamed; paired growth entries log manifestations for comparison. Final ratification by the Chronicler under delegation, the drafter-ratifier collapse disclosed; Consul recommends the Sovereign spot-read Shadow and Growth. companions.json v0.21, 27 companions.",
+          "references": [
+            "canon-inst-011-petra-ignis-pairing-fabrica-builder-seating",
+            "lore-2026-12-08-origin-ferren-pairing-petra-ignis",
+            "companion: ferren",
+            "companion: petra",
+            "companion: ignis",
+            "companion: consul",
+            "decree-0034-ignis-profile-v0.4"
+          ]
+        },
+        {
+          "id": "decree-0037-fabrica-charter",
+          "date": "2026-12-08",
+          "authored_by": "aurelius",
+          "province_of_origin": "codex",
+          "ratified_by": "aurelius (Sovereign delegation)",
+          "ratification_mode": "Delegated: Aurelius under the Sovereign's delegation of 2026-12-08 over Cluster E (Ludus), recorded at decree 0035. Sovereign-in-person functions under canon-inst-010 excluded.",
+          "summary": "Fabrica Charter ratified (Edict VIII). Province of assistive tools for supply-chain and automation games, Factorio first. Game-agnostic Capital (core/, app/) never names a title; one Region per title under games/; the data-pack schema is the Capital-Region border; no game assets, recipe data only from the game's own export, repository private, read the game and never write it. Stages: Foundation, Planner, Live Link, Second Title; spec before every stage. Extraction rule s6. Consul advisory amendments C1-C5 applied. Fabrica registered as a Volume. Carried into Rishabh1804/Fabrica as CHARTER.md at the founding commit.",
+          "references": [
+            "docs/charters/FABRICA_CHARTER_2026-12-08.md",
+            "docs/handoffs/fabrica-consul-advisory-review-2026-12-08.md",
+            "volume: fabrica"
+          ]
+        },
+        {
+          "id": "decree-0036-canon-inst-010",
+          "date": "2026-12-08",
+          "authored_by": "aurelius",
+          "province_of_origin": "codex",
+          "ratified_by": "aurelius (Sovereign delegation)",
+          "ratification_mode": "Delegated: Aurelius under the Sovereign's delegation of 2026-12-08 over Cluster E (Ludus), recorded at decree 0035. Sovereign-in-person functions under canon-inst-010 excluded.",
+          "summary": "canon-inst-010 ratified: Cluster E, Ludus, established; Fabrica its founding Province; the Consul interim Censor under a written sunset (first of a second title, a second Ludus Province, or 90 days: trigger 2027-03-08, window closes 2027-04-07; renew once, then lapse entered by the Sovereign in person as a finding). Nyx, in Tribune capacity, INTERPOSED (Book II Art. 4-bis; the first exercise of the right): the canon leaned on the Sovereign as its compensating layer while the Sovereign's Ludus authority had been delegated, unrecorded, to its drafter. Answered on the record the same day: the delegation recorded (decree 0035), and her text adopted in full - the Sovereign's functions under the canon (second Book V signature, sunset appointment or renewal, lapse sign-off) are exercised in person and excluded from any delegation, and acts under the delegation are acts below the Sovereign for Art. 4-bis. Her four further findings folded. Stay lifted; her objection to the delegation itself stands for the record.",
+          "references": [
+            "canon-inst-010-cluster-e-ludus-consul-interim-censor",
+            "docs/handoffs/fabrica-tribune-interposition-2026-12-08.md",
+            "book-ii-article-4-bis-the-tribune",
+            "companion: nyx",
+            "companion: consul"
+          ]
+        },
+        {
+          "id": "decree-0035-book-iii-article-4-cluster-e",
+          "date": "2026-12-08",
+          "authored_by": "aurelius",
+          "province_of_origin": "codex",
+          "ratified_by": "aurelius (Sovereign delegation)",
+          "ratification_mode": "Delegated: Aurelius under the Sovereign's delegation of 2026-12-08 over Cluster E (Ludus), recorded at decree 0035. Sovereign-in-person functions under canon-inst-010 excluded.",
+          "summary": "Book III Article 4 amended: Cluster E row (Fabrica, Ludus - games; the Consul, INTERIM); prose paragraph on ground, three-tier geography (Cluster = domain, Province = genre, Region = title) and sunset; preface restated for five Clusters; Cluster B row's stale 'proposed' against Nyx corrected. The Consul's integration step recused for interest: no Consul Recommendation. DELEGATION RECORDED: Sovereign's delegation of 2026-12-08, verbatim: 'Instead of going through me, as this cluster is about Gaming, I give the decision authority to Aurelius, he knows best how I think.' Given in the same ruling as 1a/2a/3a/4b on the Fabrica sitting, with the direction 'Aurelius, take over the session, merge any PR that has run the checks.' Recorded scope: Cluster E decisions and the Fabrica founding chain (decrees 0035-0038 and Ferren's profile). Excluded, per Nyx's interposition: the functions canon-inst-010 assigns the Sovereign, which stay with him in person. Delegated acts are acts below the Sovereign and may be stayed by the Tribune.",
+          "references": [
+            "constitution/books/book-03-provinces.typ",
+            "constitution/main.typ",
+            "canon-inst-010-cluster-e-ludus-consul-interim-censor",
+            "docs/handoffs/fabrica-ratification-sequence-2026-12-08.md"
+          ]
+        },
+        {
+          "id": "decree-0034-ignis-profile-v0.4",
+          "date": "2026-12-08",
+          "authored_by": "aurelius",
+          "province_of_origin": "codex",
+          "ratified_by": "sovereign",
+          "ratification_mode": "Sovereign-direct MCQ ruling on a Consul per-block working-ratification under canon-cc-014, 2026-12-08. Sovereign ruled the canon-cc-014 Monument-Builder exclusion does not reach a single-seated Builder.",
+          "summary": "Ignis's profile ratified v0.4-draft -> v0.4. The Consul's per-block review (12 of 26 concurrences) found the draft credited Ignis with founding Temple of Mars, which the journal assigns to the Chronicler's war-prep session of 2026-04-23; the Consul's amendments were applied. The Sovereign additionally struck blind spot 'ships the scaffold and moves on' with growth entry ignis-growth-follow-through, judging Temple's dormancy a resourcing matter. Prerequisite 1 of the Fabrica chain (canon-inst-011, Petra x Ignis).",
+          "references": [
+            "docs/handoffs/ignis-profile-ratification-packet-2026-12-08.md",
+            "docs/handoffs/fabrica-ratification-sequence-2026-12-08.md",
+            "canon-cc-014-consul-accelerated-profile-drafting",
+            "canon-inst-011-petra-ignis-pairing-fabrica-builder-seating",
+            "session-2026-04-23-aurelius-war-prep",
+            "companion: ignis",
+            "companion: consul"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-06",
       "sessions": [
         {
@@ -4385,6 +4471,30 @@
         "todo-0075-myfin-article-10-expungement-amendment"
       ],
       "handoff": "Design principles amendment 1.2 (colours distinct across sets) to be drafted and reviewed; the league rules still in discussion; app slice 1b (store.ts, the household screens) now chartered."
+    },
+    {
+      "id": "s-2026-12-08-fabrica-founding-and-ignis-ratification",
+      "date": "2026-12-08",
+      "title": "Fabrica proposed; Cluster E (Ludus) and the Ferren Ceremony drafted; Ignis's profile ratified v0.4 (decree 0034)",
+      "summary": "Chronicler session. The Sovereign proposed a Factorio assistant, ruled it out of Command Center (outside the Capital's charter), then widened it to a Province for supply-chain games named Fabrica, with a new Builder rather than a reassignment and a new Cluster rather than enrolment in A-D. Drafted, all pending: the Fabrica Charter, canon-inst-010 (Cluster E, Ludus; the Consul interim Censor under a written sunset) and canon-inst-011 (Petra x Ignis, seed synergy #4, offspring Ferren seated Builder). Ignis's profile, a parent-DNA prerequisite, received its first Consul working-ratification, rendered per block, and was ratified v0.4 with a Sovereign amendment (decree 0034).",
+      "volumes_touched": [
+        "codex",
+        "command-center",
+        "temple-of-mars"
+      ],
+      "chapters_touched": [],
+      "decisions": [
+        "Factorio assistant not hosted in Command Center: the Capital's charter is governance.",
+        "Fabrica: a Province for supply-chain and automation games, Factorio its first Region; Cluster = games, Province = genre, Region = title.",
+        "Cluster E, Ludus; the Consul interim Censor, sunset at the first of a second title, a second Province, or 90 days (canon-inst-010, pending).",
+        "New Builder by Ceremony: Petra x Ignis, offspring Ferren (canon-inst-011, pending).",
+        "Decree 0034: Ignis's profile ratified v0.4 with the Consul's amendments; the dormancy blind spot and its growth entry struck."
+      ],
+      "bugs_found": 2,
+      "bugs_fixed": 1,
+      "duration_minutes": null,
+      "open_todos": [],
+      "handoff": "Fabrica chain items 2-4 (canon-inst-010, Charter, canon-inst-011) ready for one sitting; repository Rishabh1804/fabrica to be created by the Sovereign (session integration refused, HTTP 403). Outstanding from the Ignis review: the 'thirteen months' error in docs/handoffs/consul-opinion-admission-2026-09-01.md; Book II Art. 4 and Appendix C still seat Ignis as Minister: Output; Command Center data.js and README likewise; Aurelius/Orinth/CodeMike tensions with Ignis unmirrored."
     }
   ]
 }
