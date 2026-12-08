@@ -67,8 +67,9 @@ game, and its own views.
 Projected Capital ≈ 2,500 LOC. **Projected total at Foundation ≈ 6,500 LOC.** Below every
 threshold in the cascade. No Governor, no General, no Centurion at founding.
 
-**LOC accounting.** Data packs are generated JSON and are not lines of code for the threshold
-cascade (Book III Art. 2). Converters that produce them are.
+**LOC accounting.** Data packs are generated JSON. This Charter counts them outside the threshold
+cascade as its own accounting rule — Book III Article 2 counts lines of code and does not address
+generated data — until a Book III ruling says otherwise. Converters are counted.
 
 **Crystallization expectation.** Factorio is a large game and its Region is the likeliest in the
 Province to cross 15K LOC and crystallize a General (Edict VII). That is the designed path, not a
@@ -79,8 +80,9 @@ failure of scope.
 The Roads are the reason the Capital stays game-agnostic.
 
 1. **`games/*` → `core/`** — every title depends on the Capital.
-2. **`core/` → nothing in `games/`.** The Capital never imports from a title. A Capital change that
-   needs title knowledge is a schema change, not an import.
+2. **Capital → nothing in `games/`.** No Capital module — `core/` or `app/` — names a title. Titles
+   register with a registry defined in `core/data`; the game switcher in `app/` reads the registry. A
+   Capital change that needs title knowledge is a schema change, not an import.
 3. **No title → another title.** Regions do not depend on each other. Shared need moves into the
    Capital through §6, or it does not move.
 4. **Concat order** for the split-file build: `core/data → core/graph → core/store → core/journal →
@@ -92,12 +94,16 @@ The Roads are the reason the Capital stays game-agnostic.
    committed. Fabrica renders its own neutral visual language.
 2. **Data packs come from the Sovereign's own installation**, exported by the game's own tooling.
    Fabrica does not scrape wikis or third-party calculators for recipe data.
-3. **The repository stays private** while it holds exported game data.
+3. **The repository stays private** while it holds exported game data, and no build bundling
+   exported game data is deployed to a publicly reachable host; a public build, if ever wanted, ships
+   without data packs and loads them from the Sovereign's device.
 4. **Read the game, never write it.** The companion mod (when it comes) writes only to
    `script-output/`; Fabrica reads that output. Fabrica never modifies saves, game files or another
    player's state, and never automates input to a running game.
 5. **No network beyond the Republic's own sync** (GitHub). RCON to a server the Sovereign runs is
    new territory requiring a Charter amendment, not a switch inside a Region.
+6. **The data-pack schema is the Capital–Region border.** Every Region reaches the Capital through
+   it; a schema change is a Capital change under Edict V.
 
 ## 5 · Stages
 
@@ -106,7 +112,7 @@ The Roads are the reason the Capital stays game-agnostic.
 | 1 | **Foundation** | Capital and Factorio Region scaffolded; run journal live; blueprint workshop decodes, stores, tags and re-encodes strings; PWA installs on mobile; light/dark and text size honored; build reproducible |
 | 2 | **Planner** | Factorio data pack converted from a `--dump-data` export; rate solver answers machines-required and bottleneck for any target rate; quality and modules/beacons modelled |
 | 3 | **Live Link** | Companion mod exports production and research state to `script-output/`; desktop Fabrica reads it via the File System Access API |
-| 4 | **Second Title** | A second title enters; the §6 extraction review is held; the Cluster E Censor sunset trigger fires (`canon-inst-010`) |
+| 4 | **Second Title** | A second title enters; the §6 extraction review is held; the Cluster E Censor sunset trigger fires if it has not already (`canon-inst-010`) |
 
 Spec-first discipline holds at every stage: no stage opens without a spec the Builder has drafted
 and the Sovereign has read.
@@ -124,7 +130,7 @@ The Capital is written from one title. Abstractions guessed from one example are
 
 | Seat | Holder | Basis |
 |---|---|---|
-| **Builder** | *Vacant, waiting* — Ferren (proposed) | `canon-inst-011`, seat-waiting exception |
+| **Builder** | *Vacant, waiting* — the offspring of `canon-inst-011` (naming the Sovereign's) | `canon-inst-011`, seat-waiting exception |
 | **Censor** (Cluster E) | The Consul, **interim** | `canon-inst-010`, with sunset |
 | **Chronicler** | Aurelius (cross-cluster) | Codex residence |
 | Governor / General / Centurion | None at founding | Threshold cascade, Book III Art. 2 |
