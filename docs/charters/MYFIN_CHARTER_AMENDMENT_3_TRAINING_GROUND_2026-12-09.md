@@ -1,6 +1,6 @@
 # MyFin Charter: Amendment 3, the Training Ground
 
-**Status: DRAFT 0.4, 9 December 2026. Not in force.** Drafted by Aurelius (Chronicler) at the Sovereign's direction ("Go with A, draft the amendment and spec."). All three seats have reviewed, and each said "revise". Their findings were folded in draft 0.3. The Builder and the Governor of Risk then checked that fold, and what they found is folded here. All of it is recorded under *Review*. The Censor's check of this draft comes next. The Sovereign has not yet read this draft.
+**Status: DRAFT 0.5, 9 December 2026. Not in force.** Drafted by Aurelius (Chronicler) at the Sovereign's direction ("Go with A, draft the amendment and spec."). All three seats have reviewed, and each said "revise". Their findings were folded in draft 0.3. The Builder and the Governor of Risk then checked that fold, and draft 0.4 folded what they found. The Censor then checked draft 0.4 under Edict V and said "revise, narrowly"; what she found is folded here. She has not yet confirmed this fold. All of it is recorded under *Review*. The Sovereign has not yet read this draft.
 **Amends:** `docs/charters/MYFIN_CHARTER_2026-08-26.md` (decree 0028): §1 Capital (one sentence), §2 Regions, §3 Roads, §4 Borders and §6 Ashen's seat.
 **Carries:** the draft decree (below). It carries no canon: it seats no one, creates no office and opens no door between Provinces.
 **Decree number:** not assigned. It is given at recording, the next free number then. The latest recorded decree is 0038. Other acts in draft may take the numbers after it first, so none is reserved here.
@@ -14,7 +14,7 @@ Edict V asks three things of a change to a Capital: the Builder's explicit revie
 
 As with Amendment 1, Aven's seat is *appointed*, so the Sovereign discharges what the Builder cannot yet. This is a Cluster D act: the Sovereign's delegation of 8 December 2026 covers Cluster E alone, so the decree is his in person.
 
-**The game's own rules** are a Province document in the MyFin repository, `docs/TRAINING_GROUND.md` (draft 0.4). This amendment says where the game may stand and what it may never do. The rules say how it plays.
+**The game's own rules** are a Province document in the MyFin repository, `docs/TRAINING_GROUND.md` (draft 0.5). This amendment says where the game may stand and what it may never do. The rules say how it plays.
 
 ---
 
@@ -25,18 +25,16 @@ As with Amendment 1, Aven's seat is *appointed*, so the Sovereign discharges wha
 - **Nothing real goes in.** Its code reads no household record, no Ledger entry and no price. What the Sovereign sets on it by hand is play, and stays on the device.
 - **Nothing it makes comes out.** A race is read by the Interface alone. It never informs a bound, a thesis, a Ledger entry, the league or an audit, and no companion cites one.
 - **It never proposes.** It shows what the splits on the grid did on simulated markets. It does not search for, rank as advice, or suggest a split.
-- **Its assumptions are stamped, and its money looks made up.** Every engine figure carries its source, its years and its date, or is marked unsourced, and a result says what it rests on. Every amount it works out is marked as simulated.
+- **Its assumptions are stamped, and its money looks made up.** Every engine figure carries its source, its years and its date, or is marked unsourced, and a result says what it rests on. Every amount it works out, or offers to be set, is marked as simulated.
 - **Ashen's matters 3 and 5 reach it.** The list stays six, and the league office is unchanged.
 - **The first Road is unchanged.** The ground is a Region off it, with a short Road of its own that meets the first only at the Interface. One sentence of §1 is narrowed to match.
-- **Nothing is built, and nothing here is in force.** The build waits on four things: this decree, the Sovereign's ratification of the game's rules, his ruling on the order of MyFin's principles, and the amendments to those principles that the rules list.
+- **Nothing is built, and nothing here is in force.** The build waits on five things: this decree, the Sovereign's ratification of the game's rules, his ruling on the order of MyFin's principles, the amendments to those principles that the rules list, and MyFin's plan and index brought into step.
 
 ## Why
 
-On 9 December 2026 the Sovereign described the game:
+On 9 December 2026 the Sovereign described the game. In the Chronicler's words: kinds of investment race as cars. A year is a lap, and the race ends after twenty. Each car has an engine of its own, and the fuel it burns is capital. The player chooses a driver, sets the speeds, plays the race out as a simulation, and sees what comes of it.
 
-> "Let's talk about investments as race car drivers. Every category of MF invested becomes a car, and every year is a loop and the simulation finishes in 20 loops. We should be able to play such a game, choose a player and adjust speeds and play it out simulation game style and see what we achieve. […] And every fund has a different engine which consumes fuel, which is the capital."
-
-**One sentence is left out at the mark.** This archive backs a public site, and two seats would not have the sentence quoted here without the Sovereign's ruling. That is his call 2 (below). His words are recorded whole in the game's rules, in the MyFin repository.
+**His own words are not quoted here.** This archive backs a public site, and the seats would not have his words quoted in it without his ruling. That is his call 2 (below). His words are recorded whole in the game's rules, in the MyFin repository.
 
 His first thought for its home was Cluster E: "Fabrica feels like a good place for it." The Chronicler read Fabrica's Charter and canon-inst-010 and advised against, on three grounds:
 
@@ -75,7 +73,7 @@ The Charter's §1 says of the Ledger: "Under Article 10 every other Region ultim
 
 > The Ledger is named Capital rather than Region deliberately. Under Article 10 every other Region **on the first Road (§3)** ultimately writes into it, reads from it, or is scored by it — it is the module every **such** Region depends upon, which is Book III Article 1's definition of a Capital exactly. The law named this Province's architectural center before the Builder arrived.
 >
-> *(Amendment 3.)* The training ground is a Region off that Road. It depends on the Capital for its boot alone: `start` hands it its seed and the day's date. It neither writes into the Ledger, nor reads from it, nor is scored by it.
+> *(Amendment 3.)* The training ground is a Region off that Road. It depends on the Capital for its boot alone: `start` hands it random bytes, from which the ground makes its seed, and the day's date. It neither writes into the Ledger, nor reads from it, nor is scored by it.
 
 Edict V's own sentence in §1 is unchanged.
 
@@ -96,11 +94,11 @@ Projected total becomes **≈ 8,400 LOC** (6,600, plus about 900 for the trainin
 > 2. **Nothing real goes in.** The ground's code reads no household record, no Ledger entry and no price. It takes only what the Sovereign sets on it by hand, and that is play however near it sits to anything real: it stays on the device, it is no record, and no companion reads it as a decision, a preference, a target or a bound (Art. 10 §4). A real figure reaches the ground by code only by a later amendment to this clause.
 > 3. **Nothing it makes comes out.** A race, a season and a set-up are read by the Interface alone (§4). They never inform a bound, a thesis, a piece of evidence, a Ledger entry, a household figure, the league or an audit.
 > 4. **It never proposes.** It works out what the splits on the grid do on simulated markets, and says so. It runs no search for a better split, names no split as the one to hold, and words no result as advice or as a proposal. It names kinds of investment, never an instrument, so it names no position. No driver is named for a companion, a fund house or a living person, so no split reads as anyone's counsel: the mandate to counsel sits only with the companions this Charter names (Art. 10 §7).
-> 5. **Its assumptions are stamped.** Every figure that drives an engine (a return, a volatility, a cost, a tax rate, an inflation rate, the odds of a crash) is stamped with its kind. Each sourced figure summarises the past, and carries its source, the years it covers and its as-of date. One worked out from other figures carries its working. Each unsourced one is a modelling choice, marked *unsourced*, with its reason. None is a forecast: the game runs them forward as a what-if, and no screen says what will happen. A result says, where it is shown, what it rests on. A figure the Sovereign changes is marked as his own. A change to the set is a change to provenance and is reviewed as one (§6, matter 3).
-> 6. **Its money is made up, and looks it.** Every amount the ground works out is marked as simulated wherever it is shown. It is never shown on a capital screen, beside a real figure, or in one total with one.
+> 5. **Its assumptions are stamped.** Every figure that drives an engine (a return, a volatility, a cost, a tax rate, an inflation rate, the odds of a crash) is stamped with its kind. Each sourced figure summarises the past, and carries its source, the years it covers and its as-of date. One worked out from other figures carries its working, whatever its kind. Each unsourced one is a modelling choice, marked *unsourced*, with its reason. None is a forecast: the game runs them forward as a what-if, and no screen says what will happen. A result says, where it is shown, what it rests on. A figure the Sovereign changes is marked as his own. A change to the set is a change to provenance and is reviewed as one (§6, matter 3).
+> 6. **Its money is made up, and looks it.** Every amount the ground works out, or offers to be set, is marked as simulated wherever it is shown. It is never shown on a capital screen, and it never shares a screen, a row or a total with a real figure.
 > 7. **It is not the league.** It has no account, no points, no table and no record. Nothing done on it is a league result or evidence of skill. The league's rules do not reach it, and the league office neither governs it nor grows by it. It opens no door to any other Province.
 >
-> *A real figure,* in these clauses and in §4, is one of the household's, one of the Ledger's, or a price read from a market. The published past figures that the ground's assumptions are tuned to, and the figures of law that it applies, are not real figures in this sense. They are what the ground states about itself, and it shows them as such.
+> *A real figure,* in these clauses and in §4, is one of the household's, one of the Ledger's, or a price read from a market. The figures of law that the ground applies, and the figures that its stamps and its limits cite from public sources, are not real figures in this sense. They are what the ground states about itself, and it shows them as such.
 
 ### §3 Roads: one Road added, the first unchanged
 
@@ -109,14 +107,14 @@ data → ledger → intake → household → analysis → risk → views → sta
                                              training → views → start
 ```
 
-**The first Road is unchanged.** The training ground is a Region off it, with a short Road of its own, which joins the first at the Interface. The ground imports nothing, neither a Region nor the Capital. What it works out is read by the Interface alone. `start` holds the Sovereign's set-up and hands the ground its seed and the day's date, and it reads nothing the ground works out. The Charter's load-bearing line needs no extension. The ground cannot reach the Ledger, because it can reach nothing.
+**The first Road is unchanged.** The training ground is a Region off it, with a short Road of its own, which joins the first at the Interface. The ground imports nothing, neither a Region nor the Capital. What it works out is read by the Interface alone. `start` hands the ground random bytes, from which the ground makes the seed, and the day's date, and holds the Sovereign's set-up. It takes from the ground only the set-up's type, its defaults and the seed, and reads no race, season or result. The Charter's load-bearing line needs no extension. The ground cannot reach the Ledger, because it can reach nothing.
 
 ### §4 Borders: add two rows
 
 | Border | Care required |
 |---|---|
-| **Every Region before the Interface, and the Capital ↛ Training ground** *(Amendment 3)* | **Nothing real goes in.** No Region before the Interface, and no part of the Capital but `start`, feeds the ground; `start` hands it only a seed, the day's date and the Sovereign's set-up. The ground imports nothing, and its code reads no household record, no Ledger entry, no price and no export from the Capital. A screen that shows the training ground shows no real figure and passes none to it. What the Sovereign sets on the ground is set by hand, stays on the device and is no record. **What CI enforces:** the imports; that a set-up's type admits only values the ground's screens offer; and that no cast builds one (the game's rules, §11). **What CI cannot see is a conduct rule:** that no screen and no part of `start` chooses such a value from a real figure, or passes in a value that the type-check does not see. It is reviewed by the Builder and the Cluster D Censor under Edict V. A real figure reaches the ground by code only by a later amendment to §2, *the training ground*, clause 2. |
-| **Training ground → Interface only** *(Amendment 3)* | **Nothing it makes comes out.** A race and a season are read by the Interface alone. `start` holds the set-up and hands the ground its seed and the day's date, and reads nothing the ground works out. The assumption set is read by the ground and shown by the Interface, and by nothing else save CI's own check of its stamps. No other Region, no export from the Capital, no script that builds a dashboard or a summary, and no league record reads a race, a season, a set-up or the set. They are never an evidence source: an evidence row sourced to the training ground fails review, and no thesis, bound or Ledger entry cites a race. **What CI enforces:** the import rules, followed through any chain of imports, and by name what `start` and the Interface's door may take from the ground and from its screens (`docs/APP_PLAN.md` §1 as amended for this ground, and the gates the game's rules list, `docs/TRAINING_GROUND.md` §11, in the MyFin repository). **What CI cannot see is a conduct rule,** in two parts. No screen hands a result back to `start` through its own interface: the Builder and the Cluster D Censor review that, as code. No companion's session cites a race or a season, reads a set-up as the Sovereign's preference, or runs the ground to form counsel: that is reviewable by the Cluster D Censor. |
+| **Every Region before the Interface, and the Capital ↛ Training ground** *(Amendment 3)* | **Nothing real goes in.** No Region before the Interface, and no part of the Capital but `start`, feeds the ground; `start` hands it only three things: random bytes, from which the ground makes the seed; the day's date; and the Sovereign's set-up, which `start` holds. The ground imports nothing, and its code reads no household record, no Ledger entry, no price and no export from the Capital. A screen that shows the training ground shows no real figure and passes none to it. What the Sovereign sets on the ground is set by hand, stays on the device and is no record. **What CI enforces:** the imports; that a set-up's type admits only values the ground's screens offer; and that no cast builds one, in the forms that a gate can read (the game's rules, §11). **What CI cannot see is a conduct rule:** that no screen and no part of `start` chooses such a value from a real figure, or passes in a value that the type-check does not see. It is reviewed at every change, not once. A change to `start` is reviewed by the Builder and the Cluster D Censor under Edict V, since `start` is Capital. A change to the Interface's door or to one of the ground's screens is reviewed by the same two seats as the Province reviews any code: the Interface is not Capital. A real figure reaches the ground by code only by a later amendment to §2, *the training ground*, clause 2. |
+| **Training ground → Interface only** *(Amendment 3)* | **Nothing it makes comes out.** A race and a season are read by the Interface alone. `start` takes from the ground only the set-up's type, its defaults and the seed, and reads no race, season or result. The assumption set is read by the ground and shown by the Interface, and by nothing else save CI's own check of its stamps. No other Region, no export from the Capital, no script that builds a dashboard or a summary, and no league record reads a race, a season, a set-up or the set. They are never an evidence source: an evidence row sourced to the training ground fails review, and no thesis, bound or Ledger entry cites a race. **What CI enforces:** the import rules, followed through any chain of imports, and by name what `start` and the Interface's door may take from the ground and from its screens (`docs/APP_PLAN.md` §1 as amended for this ground, and the gates the game's rules list, `docs/TRAINING_GROUND.md` §11, in the MyFin repository). **What CI cannot see is a conduct rule,** in two parts. No screen hands a result back to `start` through its own interface: the Builder and the Cluster D Censor review that, as code, at every change. No companion's session cites a race or a season, reads a set-up as the Sovereign's preference, or runs the ground to form counsel: that is reviewable by the Cluster D Censor. |
 
 ### §6 Enumerated jurisdiction: two matters extended
 
@@ -124,18 +122,19 @@ Two of the Governor of Risk's six matters reach the training ground. They are no
 
 - **Matter 3, provenance and staleness,** also covers the training ground's assumption set:
   - that every figure in it carries its kind, and its source, the years it covers and its as-of date, or is marked unsourced with its reason;
-  - that a figure worked out from others carries its working;
+  - that a figure worked out from others carries its working, whatever its kind;
   - that a figure the Sovereign changed is marked as his own;
   - that an assumption past its source's staleness age is disclosed on every screen that uses it.
 - **Matter 5, disclosure and refusal discipline,** also covers what the training ground says of itself:
   - that a race is shown as one draw on simulated markets;
-  - that its limits are stated on the screen, the leading sentence of each never folded away;
+  - that its limits are stated on the screen, the leading sentence of each never folded away, and that a fact which a limit states carries its source or is marked unsourced;
   - that a result resting on a figure that is unsourced, stale or changed by the Sovereign says so where the result is shown;
-  - that no result is worded as a forecast, as advice or as a proposal.
+  - that no result is worded as a forecast, as advice or as a proposal;
+  - that no rival on the grid is shown as a portfolio to hold.
 
   An engine whose figures cannot be sourced is marked unsourced or left off the grid.
 
-**What matter 5 does not take.** Clause 4 of the ground has two halves. That no result is worded as a proposal is matter 5's, and with it whether a rival, as the grid shows it, reads as one. That the code holds no search over splits is the Builder's to hold and the Censor's to review, as code is.
+**What matter 5 does not take.** Clause 4 of the ground has two halves. What the ground says is matter 5's: that no result is worded as a proposal, and that no rival is shown as a portfolio to hold. What its code does is not: that the code holds no search over splits is the Builder's to hold and the Censor's to review, as code is.
 
 **His reviews of the ground never inform his audits of counsel,** and those audits never use a race or a season (§2, *the training ground*, clause 3).
 
@@ -160,8 +159,9 @@ Each holds only through belief. That is why these two matters are the ones that 
 - It changes no term of the Charter's **Capital** but the one sentence of §1 narrowed above. Ledger, `data.js`, `store.js` and `start.js` keep their roles, and Edict V attaches to them as before.
 - **The build it permits does touch the Capital, in two places.** Each such change needs what Edict V asks: the Builder's explicit review, the Cluster D Censor's formal sign-off, and the Governor of Risk's acknowledgment where the change touches the check that holds his matter 3.
   - The Road's CI rules gain the ground's import rules, the rule against casts, and the check of its stamps.
-  - `start` hosts the ground's screens, holds the set-up, and hands the ground its seed and the day's date.
+  - `start` hands the ground random bytes, from which the ground makes the seed, and the day's date, and holds the Sovereign's set-up.
   - The store is touched only if the Sovereign later chooses that the game remember its set-up between visits (the game's rules, call 6). That would be a third place, on the same terms.
+- **The Interface is not Capital.** Its door hosts the ground's screens; `start` does not. Edict V does not attach to the door or to the screens. The Province's ordinary review of code does, at every change.
 - It **does not reorder the Road.** The first Road stands as Amendment 1 left it.
 - It grants **no executing facility** and moves nothing (§4, *MyFin ↔ the world*).
 - It **does not make the game counsel**, and it gives no companion a part in counsel. It does not widen MyFin's mandate.
@@ -201,7 +201,7 @@ When the Sovereign decrees, the Chronicler records it on these surfaces, followi
 8. **`data/companions.json`:** no change. No seat or office is created, and the extension of two matters changes no assignment.
 9. **The MyFin repository**, each by its own chain there:
    - `docs/TRAINING_GROUND.md` cites the decree, and then goes to the Sovereign for ratification;
-   - `docs/APP_PLAN.md` §1 gains the folder and the two import rules;
+   - `docs/APP_PLAN.md` §1 gains the folder and its rules: the import rules, the rule against casts and the check of its stamps;
    - the design and coding principles take the amendments the game's rules list;
    - `docs/PRINCIPLES.md` gains the new rules and gates, and a line that places rules documents below the principles; its glossary's line on a Region ("a code folder on the Road") is brought into step with §3;
    - MyFin's `CLAUDE.md` names the training ground.
@@ -214,11 +214,11 @@ The review ran in the drafting session, each seat on a different model from the 
 
 **Aven, Builder (9 Dec 2026), on draft 0.1: revise.** The ground can be fenced by gates, on the import graph that gate 15 already walks. But four things in this amendment were wrong or loose. All four were folded in 0.2:
 - **The Capital is touched.** The draft said it was not. The build changes the Road's CI rules and `start`, both Capital under Edict V. "What this amendment does not do" now says so.
-- **"Only the Interface imports it" was too narrow.** `start` must hand the ground its seed and the day's date. §3 and §4 now name `start`.
+- **"Only the Interface imports it" was too narrow.** `start` must hand the ground a seed and the day's date, as the design then stood. §3 and §4 now name `start`.
 - **Where the gates live.** §4 pointed to the design principles' gates. It now points to the plan and to the game's rules.
 - **The sizes were light.** His estimate is 800 to 1,000 lines for the ground and as much for its screens. §2 and §6 now say about 900 each and 8,400 in all, and name what the table leaves out.
 
-His findings on the game's rules are folded there. Two were folded by a different route than he proposed, and are his to check:
+His findings on the game's rules are folded there. Two were folded by a different route than he proposed. He accepted both at his check of the fold:
 - the ground imports nothing at all, where he would have let it take named pure helpers from the Capital;
 - the game takes no typed input and keeps nothing on the phone in its first stage, which takes the store out of the build.
 
@@ -238,11 +238,11 @@ His answers to the questions put to him:
 - **The new border contradicted itself about `start`.** It said that the Capital does not feed the ground, and then that `start` hands it a seed. §4's first row is written again in the words she accepted.
 - **The Capital's definition.** Book III Article 1 and the Charter's §1 say every Region depends on the Capital, and the ground depends on no Capital module but its boot. §1's sentence is narrowed.
 - **Edict V was stated short.** The header and "What this amendment does not do" now give its three requirements.
-- **"The Interface, with `start`, which boots it"** was too loose for a Charter. §3 and §4 now say what `start` holds, what it hands over, and that it reads nothing the ground works out.
+- **"The Interface, with `start`, which boots it"** was too loose for a Charter. §3 and §4 now say what `start` holds, what it hands over and what it takes back.
 - **The decree number.** A sentence about other drafts' expected numbers could not be traced in this archive, and is removed.
-- **The second border** now says that CI's own check reads the assumption set, and the status lines say all four things the build waits on.
+- **The second border** now says that CI's own check reads the assumption set, and the status lines say everything the build waits on.
 - **The placement's reason** read as a rule. It is now a reason, recorded as lore that binds nothing.
-- **The quotation.** One sentence of the Sovereign's words is left out of this public record until he rules.
+- **The quotation.** The Sovereign's own words describing the game are not quoted in this public record until he rules (call 2).
 
 Her answers to the questions put to her:
 - A Region with a short Road of its own is sound: Article 1 speaks of Roads in the plural, and a place on the first Road would let the ground import every earlier station.
@@ -251,15 +251,27 @@ Her answers to the questions put to her:
 **Where two seats differ.** Ashen would add "that it proposes no split" to matter 5 whole. Nyx would give matter 5 only the words, since the code half of clause 4 is the Builder's, reviewed by the Censor. This draft follows Nyx (§6, *What matter 5 does not take*). The difference was put to Ashen at the check of the fold, and he accepts her division.
 
 **The check of the 0.3 fold (9 Dec 2026).** The Builder and the Governor of Risk each checked the fold, again on a different model from the draft's.
-- **Aven: revise, narrowly.** His four points on this amendment are met. Two mechanisms that the game's rules added in 0.3 could each be got round with one line of code: a cast into the set-up's type, and a re-export from a training screen. Both are closed in the rules' draft 0.4, and §4 here now says, for each border, what CI enforces and what it cannot see. He also asked that §2 count the gates' tests apart; it does.
+- **Aven: revise, narrowly.** His four points on this amendment are met. Two mechanisms that the game's rules added in 0.3 could each be got round with one line of code: a cast into the set-up's type, and a re-export from a training screen. The rules' draft 0.4 answered each with a gate, and §4 here now says, for each border, what CI enforces and what it cannot see. The Censor's check then found both answers short, and the rules' draft 0.5 widens them (below). He also asked that §2 count the gates' tests apart; it does.
 - **Ashen: pass with notes.** His findings on this amendment are met, and he accepts Nyx's division of matter 5. His notes for this text are folded:
   - matter 3 names a figure's kind and its working, and clause 5 with it;
   - matter 5's line on the limits is brought into step with the game's rules;
   - *Why* no longer says that the Sovereign named every car;
-  - §6 says that whether a rival reads as a portfolio is matter 5's;
+  - §6 says that whether a rival reads as a portfolio is matter 5's (draft 0.5 moves that into matter 5's own list);
   - "a real figure" was used loosely, since the ground shows figures of law and figures from public sources. The note after the seven clauses now says what the term means.
 
-**Nyx's check** comes next, on this draft, with both of those reports before her. Its outcome is recorded here.
+**The Censor's check of draft 0.4 (9 Dec 2026), under Edict V: revise, narrowly.** Nyx checked both documents, again on a different model from the draft's, and read-only. Of her seventeen findings on draft 0.2 she found fourteen met and three met in part. She found fourteen new faults, two of them must-fix, and eight places where this amendment and the game's rules disagreed. With the two must-fix and her other notes folded, she would sign the draft off under Edict V as fit to go to the Sovereign for his calls and decree. What she found for this text is folded in draft 0.5:
+- **The words about `start` no longer matched the game's rules** (must-fix). Since the rules' draft 0.4, `start` draws random bytes and the ground makes the seed from them, so `start` does take something that the ground makes. §1's note, §3, both rows of §4 and "What this amendment does not do" now say what `start` hands over and what it takes back, in words she supplied. They also say that the Interface's door hosts the ground's screens, and `start` does not.
+- **Edict V was stretched to files that are not Capital.** §4's first row put the review of the screens under it. Edict V holds for `start`. The Interface's door and the screens are reviewed as the Province reviews any code. Both reviews come back at every change, and the row now says so.
+- **Clause 6 had been narrowed too far.** The amounts the ground offers to be set are not worked out by it, so draft 0.4 left them unmarked. The clause now covers both, and says "never shares a screen, a row or a total", as the rules do.
+- **The rivals belong in matter 5's own list.** Draft 0.4 placed them in a sentence about what matter 5 does not take, and called a rival a proposal where the Governor of Risk meant a portfolio. The list now holds the line: no rival is shown as a portfolio to hold.
+- **A limit's facts have their footing in matter 5,** not in matter 3, which covers the figures of the set. Matter 5's line on the limits now says that a fact which a limit states carries its source or is marked unsourced.
+- **Small things:** one wording, here and in the rules, for what a real figure is not; "whatever its kind" where a figure's working is asked for; five things the build waits on, where the status lines said four; what the plan gains at ratification; and two lines in this record about the Builder's check that had gone stale.
+
+Her second must-fix fault was in the game's rules: the gate against casts did not read the Interface's door. It is folded there, with her other findings on the gates.
+
+**Two lines in this draft that the Governor of Risk has not read.** Both are in matter 5, and both were added at the Censor's check: the line on the rivals, and the words on a limit's facts. He asked for each in substance at his own check. They are his to read before the decree.
+
+**Her confirmation of this fold comes next,** and its outcome is recorded here.
 
 ## The Sovereign's calls
 
@@ -269,15 +281,15 @@ Each has a recommendation; none is settled here.
    - *Recommended: leave it shut until you ask for it.*
    - *The alternative:* write the door now, as Amendment 2 wrote the real portfolio's row into the league.
    - *Ashen's note:* your own hand can already set the game close to life. So the question that matters is what the game may say about a split that is yours, and this draft's answer is: nothing more than it says of any other.
-2. **Whether your words naming kinds of investment are quoted in this archive.** The archive backs a public site, and two seats would not have that sentence quoted here without your ruling.
-   - *Recommended: leave it out here,* and keep your words whole in the MyFin repository, as this draft does.
-   - *The alternative:* quote it whole, on your ruling that it says nothing private.
+2. **Whether your own words describing the game are quoted in this archive.** The archive backs a public site, and the seats would not have your words quoted here without your ruling. This draft gives your description in the Chronicler's words (*Why*).
+   - *Recommended: leave it so,* and keep your words whole in the MyFin repository, as this draft does.
+   - *The alternative:* quote them, whole or in part, on your ruling that they say nothing private.
 3. **Whether the reason for this placement binds later ones.**
    - *Recommended: no.* It is recorded as lore. Where a later game belongs is decided when one is proposed.
    - *The alternative:* make it a rule, which is a canon and needs its own decree.
 4. **The name.** The law and the code say "training ground". The sketch calls the game "Capital Grand Prix", which gives the Republic a third sense of the word *capital*, beside a Province's Capital (Edict V) and the Architect's capital (Article 10). This is the game's rules' call 4, and one answer serves both.
    - *Recommended: "Training ground" on the screen too.*
 
-The calls about the game itself are in its rules (`docs/TRAINING_GROUND.md` §14, in the MyFin repository): eleven of them, among them which cars stand, who the rivals are, and what becomes of the sketch.
+The calls about the game itself are in its rules (`docs/TRAINING_GROUND.md` §14, in the MyFin repository): twelve of them, among them which cars stand, who the rivals are, and what becomes of the sketch.
 
 *Drafted in the Codex archive, where constitutional records live.*
