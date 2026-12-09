@@ -1,6 +1,6 @@
 # MyFin Charter: Amendment 3, the Training Ground
 
-**Status: DRAFT 0.1, 9 December 2026. Not in force.** Drafted by Aurelius (Chronicler) at the Sovereign's direction ("Go with A, draft the amendment and spec."). The seats' first review round is recorded under *Review*. The Sovereign has not yet read this draft.
+**Status: DRAFT 0.2, 9 December 2026. Not in force.** Drafted by Aurelius (Chronicler) at the Sovereign's direction ("Go with A, draft the amendment and spec."). The seats' review is recorded under *Review*, as far as it has run. The Sovereign has not yet read this draft.
 **Amends:** `docs/charters/MYFIN_CHARTER_2026-08-26.md` (decree 0028): §2 Regions, §3 Roads, §4 Borders and §6 Ashen's seat.
 **Carries:** the draft decree (below). It carries no canon: it seats no one, creates no office and opens no door between Provinces.
 **Decree number:** not assigned. It is given at recording, the next free number then. The latest recorded decree is 0038; Fabrica's Charter Amendments 1 and 2, in draft, provisionally expect 0039 and 0040.
@@ -20,10 +20,10 @@ As with Amendment 1, Aven's seat is *appointed*, so the Sovereign discharges wha
 
 **The Sovereign has asked for a game: a race of twenty laps in which every kind of investment is a car and capital is the fuel. This amendment gives the game ground in MyFin and fences that ground.**
 - **A training ground beside the league.** A single-player simulation on made-up markets. It has no account, no points, no table and no record.
-- **Nothing real goes in.** It reads no household record, no Ledger entry and no price. What the Sovereign types into it stays on the device.
+- **Nothing real goes in.** It reads no household record, no Ledger entry and no price. What the Sovereign sets on it stays on the device.
 - **Nothing it makes comes out.** A race is read by the Interface alone. It never informs a bound, a thesis, a Ledger entry, the league or an audit, and no companion cites one.
 - **It never proposes.** It shows what the splits on the grid would have done on made-up markets. It does not search for, rank as advice, or suggest a split.
-- **Its assumptions are stamped, and its money looks made up.** Every engine figure carries its source and date. Every figure it shows is marked as simulated.
+- **Its assumptions are stamped, and its money looks made up.** Every engine figure carries its source and date, or is marked unsourced. Every figure it shows is marked as simulated.
 - **Ashen's matters 3 and 5 reach it.** The list stays six, and the league office is unchanged.
 - **The Road is unchanged.** The ground has a short Road of its own, which meets the first only at the Interface.
 
@@ -63,17 +63,17 @@ A sketch of the game was made in the drafting session as a private page, with ma
 
 | Region | Projected LOC | Character | Modules |
 |---|---|---|---|
-| **Training ground** *(off the first Road, §3)* | ~800 | A single-player simulation: kinds of investment race for twenty laps on made-up markets, with capital as the fuel. Pure functions of a seed, a set-up and a stamped assumption set. It holds no record, names no position and reads nothing real (§4). | `app/src/training/`: the race, the season, the assumption set and the set-up's parser. It has no file in the repository's `household/` or `sandbox/`. |
-| **Interface** *(revised)* | ~2,700 | As before, plus the training ground's screens. | As before |
+| **Training ground** *(off the first Road, §3)* | ~900 | A single-player simulation: kinds of investment race for twenty laps on made-up markets, with capital as the fuel. Pure functions of a seed, a set-up and a stamped assumption set. It holds no record, names no position and reads nothing real (§4). | `app/src/training/`: the race, the season, the assumption set and its parser. Its screens are the Interface's, in `app/src/views/training/`. It has no file in the repository's `household/` or `sandbox/`. |
+| **Interface** *(revised)* | ~2,900 | As before, plus the training ground's screens. | As before |
 
-Projected total becomes **≈ 8,100 LOC** (6,600, plus the training ground's 800, plus 700 for the Interface), still below every threshold in the cascade. Measured at drafting, at MyFin `06f9e2e`: `app/src/` holds 3,852 lines of TypeScript outside its tests, and no code yet for the training ground or the league.
+Projected total becomes **≈ 8,400 LOC** (6,600, plus about 900 for the training ground and about 900 for its screens in the Interface), still below every threshold in the cascade. Aven's estimate at review is 800 to 1,000 lines for each. Beside this table, the build adds about 250 lines of gates under `app/scripts/` and a few dozen lines in the shell. Measured at drafting, at MyFin `06f9e2e`: `app/src/` holds 3,852 lines of TypeScript outside its tests, and no code yet for the training ground or the league.
 
 ### §2: the training ground
 
 > **The training ground** (Amendment 3). MyFin keeps a game for the Sovereign: a race of twenty laps, a lap a year, in which each kind of investment is a car, its engine is that kind's return, risk, cost and tax, and capital is the fuel. The Sovereign picks a driver, sets how the fuel is split between the cars and how more is added, and plays it out. It stands beside the Sandbox League as practice. It is not the league.
 >
 > 1. **It is a game on made-up markets.** A race is one draw of chance from stated assumptions. It is never a forecast, never counsel and never evidence, and no screen and no companion calls it any of these.
-> 2. **Nothing real goes in.** The ground reads no household record, no Ledger entry and no price. It takes only what the Sovereign types into it, and that is play: it stays on the device, it is no record, and no companion reads it as a decision, a preference, a target or a bound (Art. 10 §4). A real figure reaches the ground only by a later amendment to this clause.
+> 2. **Nothing real goes in.** The ground reads no household record, no Ledger entry and no price. It takes only what the Sovereign sets on it, and that is play: it stays on the device, it is no record, and no companion reads it as a decision, a preference, a target or a bound (Art. 10 §4). A real figure reaches the ground only by a later amendment to this clause.
 > 3. **Nothing it makes comes out.** A race, a season and a set-up are read by the Interface alone (§4). They never inform a bound, a thesis, a piece of evidence, a Ledger entry, a household figure, the league or an audit.
 > 4. **It never proposes.** It works out what the splits on the grid would have done on made-up markets, and says so. It runs no search for a better split, names no split as the one to hold, and words no result as advice. It names kinds of investment, never an instrument, so it names no position. No driver is named for a companion, a fund house or a living person, so no split reads as anyone's counsel: the mandate to counsel sits only with the companions this Charter names (Art. 10 §7).
 > 5. **Its assumptions are stamped.** Every figure that drives an engine (a return, a volatility, a cost, a tax rate, an inflation rate, the odds of a crash) is a statement about markets or about law. Each carries its source and as-of date, or is marked *unsourced*. Each is history summarised, never a forecast. One the Sovereign changes is marked as his own. A change to the set is a change to provenance and is reviewed as one (§6, matter 3).
@@ -87,14 +87,14 @@ data → ledger → intake → household → analysis → risk → views → sta
                                              training → views → start
 ```
 
-**The first Road is unchanged.** The training ground has a short Road of its own, which meets the first only at the Interface: the ground imports no Region, and only the Interface imports it. The Charter's load-bearing line needs no extension. The ground cannot reach the Ledger, because it can reach nothing.
+**The first Road is unchanged.** The training ground has a short Road of its own, which joins the first at the Interface. The ground imports nothing, neither a Region nor the Capital. Only the two stations after it on its own Road import it: the Interface and `start`, which boots the Interface and hands the ground its seed and the day's date. The Charter's load-bearing line needs no extension. The ground cannot reach the Ledger, because it can reach nothing.
 
 ### §4 Borders: add two rows
 
 | Border | Care required |
 |---|---|
-| **The first Road ↛ Training ground** *(Amendment 3)* | **Nothing real goes in.** No Region on the first Road feeds the training ground. It imports none of them, and it reads no household record, no Ledger entry, no price and no export from the Capital. A screen that shows the training ground shows no real figure and passes none to it. What the Sovereign types into the ground stays on the device and is no record. A real figure reaches the ground only by a later amendment to §2, *the training ground*, clause 2. |
-| **Training ground → Interface only** *(Amendment 3)* | **Nothing it makes comes out.** A race, a season, a set-up and the assumption set are read by the Interface alone. No other Region, no export from the Capital, no script that builds a dashboard or a summary, and no league record reads them. They are never an evidence source: an evidence row sourced to the training ground fails review, and no thesis, bound or Ledger entry cites a race. **What CI enforces:** the import rules, followed transitively (`docs/APP_PLAN.md` §1 and the design principles' gates in the MyFin repository, as amended for this ground). **What CI cannot see is a conduct rule:** no companion's session cites a race or a season, reads a set-up as the Sovereign's preference, or runs the ground to form counsel. It is reviewable by the Cluster D Censor. |
+| **The first Road ↛ Training ground** *(Amendment 3)* | **Nothing real goes in.** No Region on the first Road feeds the training ground, and nor does the Capital. The ground imports nothing, and it reads no household record, no Ledger entry, no price and no export from the Capital. `start` hands it a seed, the day's date and what the Sovereign has set, and nothing else. A screen that shows the training ground shows no real figure and passes none to it. What the Sovereign sets on the ground stays on the device and is no record. A real figure reaches the ground only by a later amendment to §2, *the training ground*, clause 2. |
+| **Training ground → Interface only** *(Amendment 3)* | **Nothing it makes comes out.** A race, a season, a set-up and the assumption set are read by the Interface alone, with `start`, which boots it. No other Region, no export from the Capital, no script that builds a dashboard or a summary, and no league record reads them. They are never an evidence source: an evidence row sourced to the training ground fails review, and no thesis, bound or Ledger entry cites a race. **What CI enforces:** the import rules, followed through any chain of imports (`docs/APP_PLAN.md` §1 as amended for this ground, and the gates the game's rules list, `docs/TRAINING_GROUND.md` §11, in the MyFin repository). **What CI cannot see is a conduct rule:** no companion's session cites a race or a season, reads a set-up as the Sovereign's preference, or runs the ground to form counsel. It is reviewable by the Cluster D Censor. |
 
 ### §6 Enumerated jurisdiction: two matters extended
 
@@ -115,17 +115,17 @@ Two of the Governor of Risk's six matters reach the training ground. They are no
 
 Each holds only through belief. That is why these two matters are the ones that reach the ground: matter 3 keeps its figures honest, and matter 5 keeps its words honest.
 
-§6's opening finding is restated for the new size: MyFin is ≈ 8,100 projected LOC against a 30,000 LOC trigger, so still none by threshold.
+§6's opening finding is restated for the new size: MyFin is ≈ 8,400 projected LOC against a 30,000 LOC trigger, so still none by threshold.
 
 ---
 
 ## What this amendment does not do
 
-- It does not touch **Capital**: Ledger, `data.js`, `store.js`, `start.js`. Edict V attaches to Capital and is unaffected. The two import rules are added to the Road's CI rules, which are Capital; that addition is signed off by the Cluster D Censor under Edict V.
+- It changes no term of the Charter's **Capital**: Ledger, `data.js`, `store.js` and `start.js` keep their roles, and Edict V attaches to them as before. **The build it permits does touch the Capital, in two places,** each signed off by the Cluster D Censor under Edict V: the Road's CI rules, which gain the ground's import rules; and `start`, which hosts the ground's screens and hands the ground its seed and the day's date. The store is touched only if the Sovereign later chooses that the game remember its set-up between visits (the game's rules, call 6); that would be a third place, under the same sign-off.
 - It **does not reorder the Road.** The first Road stands as Amendment 1 left it.
 - It grants **no executing facility** and moves nothing (§4, *MyFin ↔ the world*).
 - It **does not make the game counsel**, and it gives no companion a part in counsel. It does not widen MyFin's mandate.
-- It **seats no one and creates no office.** The training ground falls under the Builder (Aven). Its honesty falls under Ashen's seat as §6 extends it. No new seat is warranted at ~800 LOC.
+- It **seats no one and creates no office.** The training ground falls under the Builder (Aven). Its honesty falls under Ashen's seat as §6 extends it. No new seat is warranted at ~900 LOC.
 - It **does not touch the league**: its rules, its office, its door for other Provinces, decree 0032 and canon-inst-009 all stand as they are.
 - It **does not touch Cluster E.** No second title enters Fabrica and no second Province enters Ludus, so canon-inst-010's sunset calendar is unmoved.
 - It **does not ratify the game's rules.** They ratify in the MyFin repository, after this decree, by the Sovereign.
@@ -160,7 +160,7 @@ When the Sovereign decrees, the Chronicler records it on these surfaces, followi
 9. **The MyFin repository**, each by its own chain there:
    - `docs/TRAINING_GROUND.md` cites the decree, and then goes to the Sovereign for ratification;
    - `docs/APP_PLAN.md` §1 gains the folder and the two import rules;
-   - the design, coding and data principles take the amendments the game's rules list;
+   - the design and coding principles take the amendments the game's rules list;
    - `docs/PRINCIPLES.md` gains the new rules and gates, and its glossary's line on a Region ("a code folder on the Road") is brought into step with §3;
    - MyFin's `CLAUDE.md` names the training ground.
 
@@ -168,20 +168,32 @@ When the Sovereign decrees, the Chronicler records it on these surfaces, followi
 
 ## Review
 
-Review round 1 runs in the drafting session, each seat on a different model from the draft's, as MyFin's standing rule on reviews requires. Its verdicts and what was folded are recorded here when the round closes.
+The review runs in the drafting session, each seat on a different model from the draft's, as MyFin's standing rule on reviews requires. Each seat sees the reviews before it.
+
+**Aven, Builder (9 Dec 2026), on draft 0.1: revise.** The ground can be fenced by gates, on the import graph that gate 15 already walks. But four things in this amendment were wrong or loose. All are folded in 0.2:
+- **The Capital is touched.** The draft said it was not. The build changes the Road's CI rules and `start`, both Capital under Edict V. "What this amendment does not do" now says so.
+- **"Only the Interface imports it" was too narrow.** `start` must hand the ground its seed and the day's date. §3 and §4 now name `start` beside the Interface.
+- **Where the gates live.** §4 pointed to the design principles' gates. It now points to the plan and to the game's rules.
+- **The sizes were light.** His estimate is 800 to 1,000 lines for the ground and as much for its screens. §2 and §6 now say about 900 each and 8,400 in all, and name what the table leaves out.
+
+His findings on the game's rules are folded there (0.2): the lap's working, two gates as first worded, the simulated amount against the paise rule, and screenshot tests that have no harness yet. Two were folded by a different route than he proposed, and are his to check at the re-check:
+- the ground imports nothing at all, where he would have let it take named pure helpers from the Capital;
+- the game takes no typed input and keeps nothing on the phone in its first stage, which takes the store out of the build.
+
+**Ashen and Nyx** review 0.2 next.
 
 ## Open for the reviewers
 
-1. **Aven:**
-   - Can both import rules be built as gates in the repository as it stands: that `training/` imports no Region, and that a screen showing the ground imports no real-figure module?
-   - Are ~800 lines for the ground and ~700 for its screens honest figures?
+1. **Aven** (answered at review, above):
+   - Both import rules can be built as gates, on gate 15's machinery, once its import graph is drawn out as a tested function and the gates script learns the new folder.
+   - The sizes were light; they are now about 900 each.
 2. **Ashen:**
    - Is the extension of matters 3 and 5 the reach the ground needs, no more and no less?
    - Does anything here touch your league office, or lean on it?
    - Can "history summarised, never a forecast" be audited as written?
 3. **Nyx:**
    - Is a Region with a short Road of its own sound under Book III Article 1, or should the ground take a place on the first Road?
-   - The Charter says "the Interface alone"; the gate will let the shell that boots the screens through, as gate 15 does for the vision store. Is the Charter's wording still right?
+   - §3 and §4 now say "the Interface, with `start`, which boots it", as gate 15 lets the shell through for the vision store. Is that the right wording for a Charter?
    - Is "no canon" right, given that no seat, office or cross-Province door is made?
 4. **The Sovereign:**
    - **The door for your real split.** When recommending A, the Chronicler said the game could later load your real allocation as a seventh driver. This draft keeps that door shut and says a later amendment opens it. Recommended: leave it shut until you ask for it. The alternative is to write the door now, as Amendment 2 wrote the real portfolio's row into the league.
