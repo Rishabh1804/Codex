@@ -1,6 +1,7 @@
 # Charter of the Province of Fabrica
 
 **Status:** RATIFIED — decree 0037, 2026-12-08, by Aurelius under the Sovereign's delegation of that date (recorded at decree 0035), after the Consul's advisory review (amendments C1–C5 applied). Edict VIII compliance instrument.
+**Amended:** Amendment 1 (stage order), decree 0039, 2026-12-10 — `docs/charters/FABRICA_CHARTER_AMENDMENT_1_STAGE_ORDER_2026-12-08.md`.
 **Drafted:** 2026-12-08 by Aurelius (Chronicler)
 **Repository:** `Rishabh1804/Fabrica` (private) — created by the Sovereign 2026-12-08 after the drafting session's integration was refused. This Charter is carried into it as `CHARTER.md` at the founding commit; this file stays the canonical record.
 **Cluster:** E — Ludus (`canon-inst-010`, decree 0036; Book III Art. 4, decree 0035). Censor: the Consul, interim, under the sunset conditions of that canon.
@@ -109,8 +110,8 @@ The Roads are the reason the Capital stays game-agnostic.
 
 | Stage | Name | Builder ratifies complete when |
 |---|---|---|
-| 1 | **Foundation** | Capital and Factorio Region scaffolded; run journal live; blueprint workshop decodes, stores, tags and re-encodes strings; PWA installs on mobile; light/dark and text size honored; build reproducible |
-| 2 | **Planner** | Factorio data pack converted from a `--dump-data` export; rate solver answers machines-required and bottleneck for any target rate; quality and modules/beacons modelled |
+| 1 | **Foundation** | Capital and Factorio Region scaffolded; Factorio data pack converted from a `--dump-data` export; rate solver answers target and capacity questions at normal quality, with built-in machine productivity, productivity research, modules and beacons applied as per-step effects, and names the bottleneck in capacity mode; belts and trains sized; run journal live; PWA installs on mobile; light/dark and text size honored; build reproducible |
+| 2 | **Workshop** | Blueprint workshop decodes, stores, tags and re-encodes strings, books included; quality modelled in the Planner; rockets and space platforms added to the Planner as carriers |
 | 3 | **Live Link** | Companion mod exports production and research state to `script-output/`; desktop Fabrica reads it via the File System Access API |
 | 4 | **Second Title** | A second title enters; the §6 extraction review is held; the Cluster E Censor sunset trigger fires if it has not already (`canon-inst-010`) |
 

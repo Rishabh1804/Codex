@@ -2,6 +2,28 @@
   "_schema_version": 1,
   "journal": [
     {
+      "date": "2026-12-10",
+      "sessions": [
+        {
+          "id": "decree-0039-fabrica-charter-amendment-1-stage-order",
+          "date": "2026-12-10",
+          "authored_by": "ferren",
+          "province_of_origin": "fabrica",
+          "ratified_by": "sovereign",
+          "ratification_mode": "Sovereign-direct MCQ ruling, 2026-12-10 ('Approve as written'), on a Builder draft signed by the Cluster E Censor (the Consul, interim) with amendments A1–A4. Not under the decree 0035 delegation. Recorded by the Chronicler.",
+          "summary": "Fabrica Charter Amendment 1: §5 Stages reordered. The Planner (data pack from --dump-data, rate solver in target and capacity modes naming the bottleneck, built-in productivity, productivity research, modules and beacons, belts and trains, normal quality) moves into Stage 1 with the run journal; Stage 2 becomes the Workshop (blueprint workshop with books, quality, rockets and space platforms as carriers). Stages 3 and 4 and the canon-inst-010 sunset trigger unchanged. Ground: the Sovereign named ratios and logistics as the evenings lost (design discussion 2026-12-08, rulings 1a, 2c, 3, 4a).",
+          "references": [
+            "docs/charters/FABRICA_CHARTER_AMENDMENT_1_STAGE_ORDER_2026-12-08.md",
+            "docs/charters/FABRICA_CHARTER_2026-12-08.md",
+            "fabrica: docs/specs/STAGE_1_FOUNDATION_SPEC.md",
+            "decree-0037-fabrica-charter",
+            "companion: ferren",
+            "companion: consul"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "sessions": [
         {
