@@ -5,6 +5,23 @@
       "date": "2026-12-10",
       "sessions": [
         {
+          "id": "decree-0040-fabrica-charter-amendment-2-game-art",
+          "date": "2026-12-10",
+          "authored_by": "ferren",
+          "province_of_origin": "fabrica",
+          "ratified_by": "sovereign",
+          "ratification_mode": "Sovereign-direct: ruling in person 2026-12-08, approved and widened by MCQ 2026-12-10. Builder draft signed by the Cluster E Censor (the Consul, interim): v1 with B1–B5, v2 with A1–A7. Not under the decree 0035 delegation. Recorded by the Chronicler.",
+          "summary": "Fabrica Charter Amendment 2: Borders 1–3 replaced. (1) Game art (icons and interface art) only from the Sovereign's own install, stored in private data/, never in source, a public build or redistribution; install fonts count as art; no sounds or music; hand-written styles may imitate the look. (2) Game data from the --dump-data export (primary) and the install's Lua data files, parsed never executed, read in place, never stored (secondary; export wins). Never scraped. (3) Repo stays private while it holds or has held game data or art; shell-only build that fails if data/ reaches it; fresh history if ever made public. The atlas index, with UI regions keyed by game-agnostic roles, enters the data-pack schema under Edict V. Censor's condition: the build guard exists before the first build or Capital merge.",
+          "references": [
+            "docs/charters/FABRICA_CHARTER_AMENDMENT_2_GAME_ART_2026-12-10.md",
+            "docs/charters/FABRICA_CHARTER_2026-12-08.md",
+            "fabrica: docs/specs/STAGE_1_FOUNDATION_SPEC.md",
+            "decree-0039-fabrica-charter-amendment-1-stage-order",
+            "companion: ferren",
+            "companion: consul"
+          ]
+        },
+        {
           "id": "decree-0039-fabrica-charter-amendment-1-stage-order",
           "date": "2026-12-10",
           "authored_by": "ferren",

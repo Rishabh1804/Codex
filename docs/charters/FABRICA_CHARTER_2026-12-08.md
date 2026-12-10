@@ -2,6 +2,7 @@
 
 **Status:** RATIFIED — decree 0037, 2026-12-08, by Aurelius under the Sovereign's delegation of that date (recorded at decree 0035), after the Consul's advisory review (amendments C1–C5 applied). Edict VIII compliance instrument.
 **Amended:** Amendment 1 (stage order), decree 0039, 2026-12-10 — `docs/charters/FABRICA_CHARTER_AMENDMENT_1_STAGE_ORDER_2026-12-08.md`.
+**Amended:** Amendment 2 (game art and data files; Borders 1–3), decree 0040, 2026-12-10 — `docs/charters/FABRICA_CHARTER_AMENDMENT_2_GAME_ART_2026-12-10.md`.
 **Drafted:** 2026-12-08 by Aurelius (Chronicler)
 **Repository:** `Rishabh1804/Fabrica` (private) — created by the Sovereign 2026-12-08 after the drafting session's integration was refused. This Charter is carried into it as `CHARTER.md` at the founding commit; this file stays the canonical record.
 **Cluster:** E — Ludus (`canon-inst-010`, decree 0036; Book III Art. 4, decree 0035). Censor: the Consul, interim, under the sunset conditions of that canon.
@@ -91,13 +92,29 @@ The Roads are the reason the Capital stays game-agnostic.
 
 ## 4 · Borders
 
-1. **No game assets.** Icons, sprites, sounds and art belong to the games' developers and are never
-   committed. Fabrica renders its own neutral visual language.
-2. **Data packs come from the Sovereign's own installation**, exported by the game's own tooling.
-   Fabrica does not scrape wikis or third-party calculators for recipe data.
-3. **The repository stays private** while it holds exported game data, and no build bundling
-   exported game data is deployed to a publicly reachable host; a public build, if ever wanted, ships
-   without data packs and loads them from the Sovereign's device.
+1. **Game art only from the Sovereign's own installation, for his own use.** Fabrica's converter
+   may extract icons (items, fluids, recipes, machines, technologies) and interface art (panels,
+   frames, buttons, slots) from the Sovereign's own game install. Art is never taken from a wiki, a
+   third-party calculator or any other source. Extracted art is stored in `data/` of this private
+   repository with the data pack and synced to his devices. It is **never** placed in the source
+   tree (everything outside `data/`), **never** bundled into a build served from a publicly
+   reachable host, and **never** redistributed. Any other file taken from the install, a font
+   included, is held to this Border whatever its licence. Sounds and music are not used. Fabrica's
+   own styles may imitate the game's look (layout, colour, proportion), written by hand; a style
+   that embeds, traces or re-encodes extracted art is extracted art. No game code is copied into the
+   repository; the install is read in place, at runtime, under Border 2.
+2. **Game data only from the Sovereign's own game:** its `--dump-data` export, which is primary,
+   and the Lua data files of his install, read in place at runtime as a secondary source and
+   cross-check. The Lua files are parsed, never executed, and never stored or synced; only values
+   converted into the pack are kept. Never scraped from wikis or third-party calculators. Where the
+   two disagree, the export wins: it is the game's own evaluation of those files.
+3. **The repository stays private** while it holds, or has ever held, game data (exported or read
+   from the install) or game art, and no build bundling either is deployed to a publicly reachable
+   host. The build emits only the shell into its own output directory and fails if any file from
+   `data/` reaches it; the hosting configuration also excludes `data/`. A public build, if ever
+   wanted, ships without them and loads them from the Sovereign's synced data. If any part of the
+   repository is ever made public, it is published from a fresh history that has never contained
+   `data/` or its release assets; removing `data/` from the tree is not enough.
 4. **Read the game, never write it.** The companion mod (when it comes) writes only to
    `script-output/`; Fabrica reads that output. Fabrica never modifies saves, game files or another
    player's state, and never automates input to a running game.
