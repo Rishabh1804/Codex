@@ -1,6 +1,6 @@
 # MyFin Charter: Amendment 3, the Training Ground
 
-**Status: DRAFT 0.6, 9 December 2026. Not in force.** Drafted by Aurelius (Chronicler) at the Sovereign's direction ("Go with A, draft the amendment and spec."). All three seats have reviewed, and each said "revise". Their findings were folded in draft 0.3. The Builder and the Governor of Risk then checked that fold, and draft 0.4 folded what they found. The Censor then checked draft 0.4 under Edict V and said "revise, narrowly"; draft 0.5 folded what she found. She then confirmed that fold, with notes, and this draft folds her notes. The Builder and the Governor of Risk have not read a draft since 0.3; their reads of this one are next. All of it is recorded under *Review*. The Sovereign has not yet read this draft.
+**Status: DRAFT 0.7, 9 December 2026. Not in force.** Drafted by Aurelius (Chronicler) at the Sovereign's direction ("Go with A, draft the amendment and spec."). All three seats have reviewed, and each said "revise". Their findings were folded in draft 0.3. The Builder and the Governor of Risk then checked that fold, and draft 0.4 folded what they found. The Censor then checked draft 0.4 under Edict V and said "revise, narrowly"; draft 0.5 folded what she found. She then confirmed that fold, with notes, and draft 0.6 folded her notes. The Governor of Risk then read draft 0.6 and acknowledged it, with notes. The Builder read it and did not acknowledge the gates of the game's rules. Draft 0.7 folds what both found; neither has read it. All of it is recorded under *Review*. The Sovereign has not yet read this draft.
 **Amends:** `docs/charters/MYFIN_CHARTER_2026-08-26.md` (decree 0028): §1 Capital (one sentence), §2 Regions, §3 Roads, §4 Borders and §6 Ashen's seat.
 **Carries:** the draft decree (below). It carries no canon: it seats no one, creates no office and opens no door between Provinces.
 **Decree number:** not assigned. It is given at recording, the next free number then. The latest recorded decree is 0038. Other acts in draft may take the numbers after it first, so none is reserved here.
@@ -14,7 +14,7 @@ Edict V asks three things of a change to a Capital: the Builder's explicit revie
 
 As with Amendment 1, Aven's seat is *appointed*, so the Sovereign discharges what the Builder cannot yet. This is a Cluster D act: the Sovereign's delegation of 8 December 2026 covers Cluster E alone, so the decree is his in person.
 
-**The game's own rules** are a Province document in the MyFin repository, `docs/TRAINING_GROUND.md` (draft 0.6). This amendment says where the game may stand and what it may never do. The rules say how it plays.
+**The game's own rules** are a Province document in the MyFin repository, `docs/TRAINING_GROUND.md` (draft 0.7). This amendment says where the game may stand and what it may never do. The rules say how it plays.
 
 ---
 
@@ -127,10 +127,10 @@ Two of the Governor of Risk's six matters reach the training ground. They are no
   - that an assumption past its source's staleness age is disclosed on every screen that uses it.
 - **Matter 5, disclosure and refusal discipline,** also covers what the training ground says of itself:
   - that a race is shown as one draw on simulated markets;
-  - that its limits are stated on the screen, the leading sentence of each never folded away, and that a fact which a limit states carries its source or is marked unsourced;
+  - that its limits are stated on the screen, the leading sentence of each never folded away, and that a fact which a limit states carries its source and its date, and is shown as stale once past its source's age, or is marked unsourced;
   - that a result resting on a figure that is unsourced, stale or changed by the Sovereign says so where the result is shown;
   - that no result is worded as a forecast, as advice or as a proposal;
-  - that no rival on the grid is shown as a portfolio to hold.
+  - that no rival on the grid, whether it holds one car or several, is shown as a portfolio to hold.
 
   An engine whose figures cannot be sourced is marked unsourced or left off the grid.
 
@@ -157,7 +157,7 @@ Each holds only through belief. That is why these two matters are the ones that 
 ## What this amendment does not do
 
 - It changes no term of the Charter's **Capital** but the one sentence of §1 narrowed above. Ledger, `data.js`, `store.js` and `start.js` keep their roles, and Edict V attaches to them as before.
-- **The build it permits does touch the Capital, in two places.** Each such change needs what Edict V asks: the Builder's explicit review, the Cluster D Censor's formal sign-off, and the Governor of Risk's acknowledgment where the change touches the check that holds his matter 3.
+- **The build it permits does touch the Capital, in two places.** Each such change needs what Edict V asks: the Builder's explicit review, the Cluster D Censor's formal sign-off, and the Governor of Risk's acknowledgment where the change touches the check that holds his matters 3 and 5.
   - The Road's CI rules gain the ground's import rules, the rule against casts, and the check of its stamps.
   - `start` hands the ground random bytes, from which the ground makes the seed, and the day's date, and holds the Sovereign's set-up.
   - The store is touched only if the Sovereign later chooses that the game remember its set-up between visits (the game's rules, call 6). That would be a third place, on the same terms.
@@ -269,7 +269,7 @@ Her answers to the questions put to her:
 
 Her second must-fix fault was in the game's rules: the gate against casts did not read the Interface's door. It is folded there, with her other findings on the gates.
 
-**Two lines in this draft that the Governor of Risk has not read.** Both are in matter 5, and both were added at the Censor's check of draft 0.4: the line on the rivals, and the words on a limit's facts. He asked for each in substance at his own check. The Censor asked that he acknowledge them before this amendment is put to the Sovereign. His read is next.
+**The two lines added to matter 5 are acknowledged by the Governor of Risk** (10 Dec 2026), each with a change of wording that is folded in draft 0.7: a limit's fact carries its date and is shown as stale, and the line on the rivals holds whether a rival has one car or several.
 
 **The Censor's confirmation of the 0.5 fold (9 Dec 2026): confirmed, with notes.** Nyx read draft 0.5 of both documents, again on a different model from the draft's, and read-only. She found all fourteen of the new faults from her check of draft 0.4 met. She left one place where this amendment and the game's rules still disagreed, and five notes, none of them must-fix. All six are folded in draft 0.6, each by a fix she worded:
 - **Who hosts the screens.** This amendment says that the Interface's door hosts the ground's screens and that `start` does not. The rules' gate still let `start` import a screen. The gate now lets the door alone import one, and §4's second row says by name what each may take.
@@ -277,11 +277,15 @@ Her second must-fix fault was in the game's rules: the gate against casts did no
 - **Where a simulated amount is shown.** Clause 6 said "a capital screen", which nothing in the Charter defines. It now says that such an amount is shown only on the ground's screens.
 - **Three notes were for the game's rules,** on its gates, and are folded there.
 
-**What her confirmation is, and is not.** It is her check that draft 0.5 folded what she found. It is not her formal sign-off under Edict V: she signed nothing at her check of draft 0.4, and she gives the sign-off when a change to the Capital comes to her for review. She has not read draft 0.6.
+**What her confirmation is, and is not.** It is her check that draft 0.5 folded what she found. It is not her formal sign-off under Edict V: she signed nothing at her check of draft 0.4, and she gives the sign-off when a change to the Capital comes to her for review. She has read neither draft 0.6 nor draft 0.7.
 
 **One sentence of §4 is the drafter's own alignment,** and no seat worded it: with the door between a screen and `start`, the conduct rule of the second row now names the door as well as the screens.
 
-**The Builder's and the Governor of Risk's reads of draft 0.6 come next,** and their outcomes are recorded here.
+**The reads of draft 0.6 (10 Dec 2026).** Each on a different model from the draft's, and read-only.
+- **Ashen, Governor of Risk: acknowledged, with notes.** He acknowledges both new lines of matter 5 with the changes above, and finds nothing that touches his other four matters or the league office. He found one overclaim in the game's rules, about what the check of the stamps can hold; it is corrected there. At his note, the Edict V line above now names matters 3 and 5.
+- **Aven, Builder: not acknowledged.** He found nothing wrong in this amendment, and two must-fix faults in the gates of the game's rules. The rules' draft 0.7 folds both in the wording he gave. He has not read that fold, so his acknowledgment is not given.
+
+Neither seat has read draft 0.7.
 
 ## The Sovereign's calls
 
