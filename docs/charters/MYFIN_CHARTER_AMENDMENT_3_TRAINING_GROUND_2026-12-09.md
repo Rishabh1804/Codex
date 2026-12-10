@@ -1,6 +1,6 @@
 # MyFin Charter: Amendment 3, the Training Ground
 
-**Status: DRAFT 0.7, 9 December 2026. Not in force.** Drafted by Aurelius (Chronicler) at the Sovereign's direction ("Go with A, draft the amendment and spec."). All three seats have reviewed, and each said "revise". Their findings were folded in draft 0.3. The Builder and the Governor of Risk then checked that fold, and draft 0.4 folded what they found. The Censor then checked draft 0.4 under Edict V and said "revise, narrowly"; draft 0.5 folded what she found. She then confirmed that fold, with notes, and draft 0.6 folded her notes. The Governor of Risk then read draft 0.6 and acknowledged it, with notes. The Builder read it and did not acknowledge the gates of the game's rules. Draft 0.7 folds what both found; neither has read it. All of it is recorded under *Review*. The Sovereign has not yet read this draft.
+**Status: DRAFT 0.8, 9 December 2026. Not in force.** Drafted by Aurelius (Chronicler) at the Sovereign's direction ("Go with A, draft the amendment and spec."). All three seats have reviewed, and each said "revise". Their findings were folded in draft 0.3. The Builder and the Governor of Risk then checked that fold, and draft 0.4 folded what they found. The Censor then checked draft 0.4 under Edict V and said "revise, narrowly"; draft 0.5 folded what she found. She then confirmed that fold, with notes, and draft 0.6 folded her notes. The Governor of Risk then read draft 0.6 and acknowledged it, with notes. The Builder read it and did not acknowledge the gates of the game's rules. Draft 0.7 folded what both found. The Builder then read that fold and acknowledged the gates, with three notes on wording; the rules' draft 0.8 folds them, and this draft records it with no other change. All of it is recorded under *Review*. The Sovereign has not yet read this draft.
 **Amends:** `docs/charters/MYFIN_CHARTER_2026-08-26.md` (decree 0028): §1 Capital (one sentence), §2 Regions, §3 Roads, §4 Borders and §6 Ashen's seat.
 **Carries:** the draft decree (below). It carries no canon: it seats no one, creates no office and opens no door between Provinces.
 **Decree number:** not assigned. It is given at recording, the next free number then. The latest recorded decree is 0038. Other acts in draft may take the numbers after it first, so none is reserved here.
@@ -14,7 +14,7 @@ Edict V asks three things of a change to a Capital: the Builder's explicit revie
 
 As with Amendment 1, Aven's seat is *appointed*, so the Sovereign discharges what the Builder cannot yet. This is a Cluster D act: the Sovereign's delegation of 8 December 2026 covers Cluster E alone, so the decree is his in person.
 
-**The game's own rules** are a Province document in the MyFin repository, `docs/TRAINING_GROUND.md` (draft 0.7). This amendment says where the game may stand and what it may never do. The rules say how it plays.
+**The game's own rules** are a Province document in the MyFin repository, `docs/TRAINING_GROUND.md` (draft 0.8). This amendment says where the game may stand and what it may never do. The rules say how it plays.
 
 ---
 
@@ -277,15 +277,15 @@ Her second must-fix fault was in the game's rules: the gate against casts did no
 - **Where a simulated amount is shown.** Clause 6 said "a capital screen", which nothing in the Charter defines. It now says that such an amount is shown only on the ground's screens.
 - **Three notes were for the game's rules,** on its gates, and are folded there.
 
-**What her confirmation is, and is not.** It is her check that draft 0.5 folded what she found. It is not her formal sign-off under Edict V: she signed nothing at her check of draft 0.4, and she gives the sign-off when a change to the Capital comes to her for review. She has read neither draft 0.6 nor draft 0.7.
+**What her confirmation is, and is not.** It is her check that draft 0.5 folded what she found. It is not her formal sign-off under Edict V: she signed nothing at her check of draft 0.4, and she gives the sign-off when a change to the Capital comes to her for review. She has read no draft after 0.5.
 
 **One sentence of §4 is the drafter's own alignment,** and no seat worded it: with the door between a screen and `start`, the conduct rule of the second row now names the door as well as the screens.
 
 **The reads of draft 0.6 (10 Dec 2026).** Each on a different model from the draft's, and read-only.
 - **Ashen, Governor of Risk: acknowledged, with notes.** He acknowledges both new lines of matter 5 with the changes above, and finds nothing that touches his other four matters or the league office. He found one overclaim in the game's rules, about what the check of the stamps can hold; it is corrected there. At his note, the Edict V line above now names matters 3 and 5.
-- **Aven, Builder: not acknowledged.** He found nothing wrong in this amendment, and two must-fix faults in the gates of the game's rules. The rules' draft 0.7 folds both in the wording he gave. He has not read that fold, so his acknowledgment is not given.
+- **Aven, Builder: not acknowledged.** He found nothing wrong in this amendment, and two must-fix faults in the gates of the game's rules. The rules' draft 0.7 folds both in the wording he gave. He then read that fold (10 Dec 2026): **acknowledged, with notes.** Both faults are closed as written and no must-fix is left. His three notes on wording are folded in the rules' draft 0.8.
 
-Neither seat has read draft 0.7.
+The Governor of Risk has not read draft 0.7 or 0.8. The Builder has not read 0.8, which changes nothing in this amendment but this record.
 
 ## The Sovereign's calls
 
