@@ -1663,17 +1663,17 @@
         "ludus"
       ],
       "repo": "rishabh1804/Fabrica",
-      "current_phase": "Chartered and seated 2026-12-08 (decrees 0035–0038). Repository founded with README, draft CLAUDE.md and CHARTER.md. Next: the Stage 1 (Foundation) spec for the Factorio Region — run journal and blueprint workshop — which the Sovereign reads before any build (Charter §5).",
+      "current_phase": "Chartered and seated 2026-12-08 (decrees 0035–0038). Charter amended 2026-12-10: Amendment 1 moves the Planner into Stage 1 (decree 0039); Amendment 2 admits game art and Lua data files from the Sovereign's own install under a shell-only build guard (decree 0040). Stage 1 spec v0.2 (fabrica: docs/specs/STAGE_1_FOUNDATION_SPEC.md) awaits the Sovereign's read; then build. Target build: Factorio 2.0.72 + Space Age. Before the first Capital merge: the consul.md amendment (canon-inst-010) and the build guard.",
       "chapters": [
         {
           "id": "fabrica-stage-1-foundation",
-          "name": "Stage 1 — Foundation",
-          "status": "planned",
+          "name": "Stage 1 — Foundation (Planner first)",
+          "status": "spec-drafting",
           "started": null,
           "completed": null,
           "ended": null,
-          "summary": "Run journal and blueprint workshop for Factorio, installable PWA on mobile; the Capital holds only what Factorio needs (Charter §6). Spec first.",
-          "spec_url": "codex: docs/charters/FABRICA_CHARTER_2026-12-08.md §5",
+          "summary": "Planner (target + capacity modes, bottleneck named; belts and trains; productivity, modules, beacons; normal quality), run journal, PWA on mobile with the game's look. Spec v0.2 awaits the Sovereign's read.",
+          "spec_url": "fabrica: docs/specs/STAGE_1_FOUNDATION_SPEC.md",
           "_deleted": false,
           "_deleted_date": null,
           "order": 1
